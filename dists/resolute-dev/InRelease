@@ -1,0 +1,25 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: resolute-dev
+Components: main
+Date: Wed, 23 Dec 2026 19:18:41 +0000
+Description: SlateOS packages
+Label: Slate
+Origin: Slate
+Suite: resolute-dev
+Version: 1.0
+SHA256:
+ 2cbe1a4a67f8cbf7402137b67bdd2f0029b7ba71d72e872335204ba07d0f1495            90640 main/binary-amd64/Packages
+ 6d4e710c1b23675dcdc9f57fe257990af7671654f015a764185f8350fd8c64c3            20800 main/binary-amd64/Packages.gz
+ 0c485f93781feed7090ea077467c18968cf162fd509cc26844bc6995e5b1d0d2            18820 main/binary-amd64/Packages.xz
+ ede695305e18a38e66373f918f385487d7d2dd6130dfe9b99e2b844c71952bde               85 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSqNoiyqDW1HA962AWiTrJinFAVZwUCaywekQAKCRCiTrJinFAV
+Z9KNAQDwzoRAQqpXQ2SV5YcWxhwKHQug4BTdTe7bkNMq3rQGLwEAvyZDPO3ihr3Y
+FFdK53qsHZP6LApk/q72VuYB2RGg6QQ=
+=C6jP
+-----END PGP SIGNATURE-----
